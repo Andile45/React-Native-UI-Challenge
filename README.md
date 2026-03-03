@@ -61,13 +61,6 @@ A React Native (Expo) app that implements a **cryptocurrency exchange** UI: dark
 └── package.json
 ```
 
-## Build & submission
-
-- **APK / build**: Build with EAS or Expo and upload the build (e.g. to Google Drive) as required by your assignment.
-- **Google Drive link**: Add your build link here when ready.
-
-  ```text
-  Google Drive (build): [your-link-here]
   ```
 
 ## Repository
