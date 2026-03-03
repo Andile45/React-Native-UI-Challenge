@@ -1,50 +1,79 @@
-# Welcome to your Expo app 👋
+# React Native UI Challenge – Exchange Screen
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native (Expo) app that implements a **cryptocurrency exchange** UI: dark-themed screen with ETH/USD conversion, exchange rate, and a "Buy ETH" flow with confirmation modal.
+
+## Features
+
+- **Exchange screen**: Dark layout with purple edge gradients, two currency cards (ETH and USD), swap button, and live-style rate display.
+- **Header**: Back navigation, centered "Exchange" title, notification bell with badge.
+- **Currency rows**: Reusable rows with icon (Ethereum & dollar), label + dropdown chevron, amount, and balance.
+- **Buy ETH**: Gradient button with press/hover feedback; tap opens a **confirmation modal** (Confirm / Cancel).
+- **Typography**: [Poppins](https://fonts.google.com/specimen/Poppins) (Regular, Medium, SemiBold, Bold) via `@expo-google-fonts/poppins`.
+- **Responsive**: Card width and font sizes adapt to screen size.
+- **Icons**: Custom SVG icons for ETH and USD (solid styles).
+
+## Tech stack
+
+- **React Native** with **Expo** (SDK 54)
+- **Expo Router** (file-based routing)
+- **TypeScript**
+- **react-native-svg** (gradients, icons)
+- **react-native-safe-area-context**
 
 ## Get started
 
-1. Install dependencies
+1. **Install dependencies**
 
    ```bash
    npm install
    ```
 
-2. Start the app
+2. **Start the app**
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+3. **Run the app**
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+   - Press `a` for Android emulator  
+   - Press `i` for iOS simulator  
+   - Or scan the QR code with **Expo Go** on your device  
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Project structure
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+├── app/
+│   ├── _layout.tsx      # Root layout, Poppins font loading
+│   ├── index.tsx        # Home – link to Exchange
+│   └── exchange.tsx     # Exchange screen (header + card)
+├── components/
+│   ├── exchange-card.tsx    # ETH/USD cards, rate, Buy ETH, modal, fees
+│   ├── exchange-header.tsx  # Back, title, bell
+│   ├── icons-svg.tsx        # EthSvg, UsdSvg
+│   ├── themed-text.tsx      # Themed text (Poppins)
+│   └── themed-view.tsx      # Themed container
+├── constants/
+│   └── theme.ts         # Light/dark colors
+├── hooks/
+│   ├── use-color-scheme.ts
+│   └── use-theme-color.ts
+└── package.json
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Build & submission
 
-## Learn more
+- **APK / build**: Build with EAS or Expo and upload the build (e.g. to Google Drive) as required by your assignment.
+- **Google Drive link**: Add your build link here when ready.
 
-To learn more about developing your project with Expo, look at the following resources:
+  ```text
+  Google Drive (build): [your-link-here]
+  ```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Repository
 
-## Join the community
+- **GitHub**: [Andile45/React-Native-UI-Challenge](https://github.com/Andile45/React-Native-UI-Challenge)
 
-Join our community of developers creating universal apps.
+## License
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Private / educational use as per course requirements.
